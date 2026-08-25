@@ -1,2 +1,2 @@
 ##this is a demo file
-my name is GIT
+my name is DEMO GIT
